@@ -13,3 +13,9 @@ Then enable **PF2e Bulk Spell Preparation Import** in the world's **Manage Modul
 Version 0.1.19 targets Foundry VTT 14.371 and PF2e 8.7.2. The Animist features also require PF2e Dailies, tested with 4.24.1.
 
 This repository hosts release downloads only. For previous versions, see [Releases](https://github.com/Rzachprime/PF2e-MagicQoLFeatures-Releases/releases).
+
+## Known behavior
+
+Use bulk import with one prepared spellcasting entry at a time. If you open the spell browser from two Preparation windows before the first finishes loading, the earlier request can take over and change the **Add to** destination. Opening the browser does not import anything.
+
+If the destination is wrong, close both Preparation windows and the Compendium Browser. Reopen just the Preparation window you want, click **Browse Spells in Bulk**, and check the **Add to** label before importing.
