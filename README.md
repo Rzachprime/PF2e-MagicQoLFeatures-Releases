@@ -2,6 +2,10 @@
 
 Optional spellcasting tools for Pathfinder Second Edition in Foundry VTT: bulk spell import, spontaneous spell browsing, collapsible spell sections, and an improved Animist apparition exchange.
 
+## User guide
+
+[Read the illustrated user guide](docs/user-guide.md) for installation, feature settings, and step-by-step instructions with Foundry screenshots.
+
 ## Install
 
 In Foundry Setup, open **Add-on Modules > Install Module** and paste this into **Manifest URL**:
